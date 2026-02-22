@@ -1,0 +1,2 @@
+This is a confidential message.
+AES encryption protects this file.
